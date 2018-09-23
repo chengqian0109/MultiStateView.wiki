@@ -1,6 +1,6 @@
 Welcome to the MultiStateView wiki!
 ## Getting started
-Add it in your root build.gradle at the end of repositories:
+- 1.Add it in your root build.gradle at the end of repositories:
 ```
 allprojects {
 	repositories {
@@ -9,7 +9,7 @@ allprojects {
 	}
 }
 ```
-Add the dependency to your module:
+- 2.Add the dependency to your module:
 ```
 dependencies {
         implementation 'com.github.chengqian0109:MultiStateView:VERSION_CODE'
